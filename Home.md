@@ -1,3 +1,3 @@
-Welcome to the burp-cph wiki!
+Welcome to the CPH wiki!
 
-This is the future home of CPH's full guide.
+If you've already gone through the [quickstart guide](https://github.com/elespike/burp-cph/blob/master/README.md), read on for advanced usage.
