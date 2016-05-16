@@ -1,1 +1,0 @@
-If you need to issue a different request in order to extract a fresh value to be consumed (e.g., a CSRF token), either copy/paste a request into the appropriate pane or simply right-click the request in question from anywhere in Burp and choose 'Send to CPH'.
